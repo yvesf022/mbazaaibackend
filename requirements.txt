@@ -1,6 +1,6 @@
-fastapi
-uvicorn
-transformers
-torch
-sentencepiece
-sacremoses
+fastapi==0.120.4
+uvicorn==0.38.0
+transformers==4.57.1
+torch==2.9.0
+sentencepiece==0.2.1
+sacremoses==0.1.1
